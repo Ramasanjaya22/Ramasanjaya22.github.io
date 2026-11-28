@@ -3,7 +3,7 @@
 <channel>
 <title>Rama Sanjaya — writing</title>
 <link>https://ramasanjaya.vercel.app/blog</link>
-<description>Notes from building software in Bandung & Jakarta.</description>
+<description>Notes from building software in Bandung &amp; Jakarta.</description>
 <language>en</language>
 <lastBuildDate>Mon, 09 Nov 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://ramasanjaya.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
@@ -13,6 +13,12 @@
 <guid isPermaLink="true">https://ramasanjaya.vercel.app/blog/matching-1170-exporters</guid>
 <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
 <description>Every claim in BYRIS points at one of 71,349 evidence rows across 1,170 exporters. Keeping that provenance attached was the hard part</description>
+<category>BYRIS</category>
+<category>Indonesian exporters</category>
+<category>data provenance</category>
+<category>PostgreSQL</category>
+<category>Go</category>
+<category>matching</category>
 </item>
 <item>
 <title>Catatan belajar: Obsidian, RSS, dan terjemahan otomatis</title>
@@ -20,6 +26,10 @@
 <guid isPermaLink="true">https://ramasanjaya.vercel.app/blog/learning-notebook</guid>
 <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
 <description>Apa yang saya pasang dan coba sendiri baru-baru ini: Obsidian, feed RSS di /rss.xml, dan terjemahan otomatis dari Mandarin ke Indonesia (sumber: airss.qiaomu.ai). Notebook belajar, 4 November 2026.</description>
+<category>Obsidian</category>
+<category>RSS</category>
+<category>Bahasa Indonesia</category>
+<category>learning notes</category>
 </item>
 <item>
 <title>The student deck: eight concept projects, 2021–2024</title>
@@ -27,6 +37,10 @@
 <guid isPermaLink="true">https://ramasanjaya.vercel.app/blog/student-portfolio-2021-2024</guid>
 <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
 <description>Eight concept projects from my student years at Telkom University, published as the original deck slides: AnyBuy, Bacain AI, MahirTalk AI, Pertamina Hulu Rokan, Kerry Group, Stay Young Mirror, Patrol AR and Netralens.</description>
+<category>Telkom University</category>
+<category>student projects</category>
+<category>AR</category>
+<category>applied AI</category>
 </item>
 </channel>
 </rss>

@@ -10,7 +10,8 @@ Rama Sanjaya is a product engineer based in Bandung & Jakarta, Indonesia (GMT+7)
 - Location: Bandung & Jakarta, Indonesia (GMT+7)
 - Current work: BYRIS, a census of 1,170 Indonesian exporters scored against 71,349 evidence rows
 - Stack: SvelteKit, TypeScript, Go, PostgreSQL, Python
-- Availability: remote roles in Singapore, Malaysia and Australia; contract work
+- Availability: full-time remote roles in Singapore, Malaysia and Australia; contract work
+- Last updated: 2026-11-28
 - Email: ramasanjaya3302@gmail.com
 - LinkedIn: https://www.linkedin.com/in/rama-sanjaya22/
 - GitHub: https://github.com/Ramasanjaya22
