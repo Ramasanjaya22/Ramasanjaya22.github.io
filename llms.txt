@@ -1,0 +1,36 @@
+# Rama Sanjaya
+
+> Product engineer in Bandung & Jakarta, Indonesia. Builds data-heavy and AI-driven products end to end: the data pipeline, the matching logic, and the interface.
+
+Rama Sanjaya is a product engineer based in Bandung & Jakarta, Indonesia (GMT+7). He builds products end to end — Python collection pipelines, PostgreSQL lineage, Go matching engines, and SvelteKit interfaces — and is open to remote roles in Singapore, Malaysia and Australia.
+
+## Key facts
+- Name: Rama Sanjaya
+- Role: Product engineer (applied AI)
+- Location: Bandung & Jakarta, Indonesia (GMT+7)
+- Current work: BYRIS, a census of 1,170 Indonesian exporters scored against 71,349 evidence rows
+- Stack: SvelteKit, TypeScript, Go, PostgreSQL, Python
+- Availability: full-time remote roles in Singapore, Malaysia and Australia; contract work
+- Last updated: 2026-11-28
+- Email: ramasanjaya3302@gmail.com
+- LinkedIn: https://www.linkedin.com/in/rama-sanjaya22/
+- GitHub: https://github.com/Ramasanjaya22
+
+## Pages
+- [Home](https://ramasanjaya.vercel.app/): Portfolio — selected work, background and contact.
+- [About](https://ramasanjaya.vercel.app/about): Full profile, skills, availability and frequently asked questions.
+- [BYRIS case study](https://ramasanjaya.vercel.app/work/byris): 1,170 exporters, 71,349 evidence rows, PostgreSQL lineage and a Go matcher.
+- [NusaSportJourney case study](https://ramasanjaya.vercel.app/work/nusa): A sport-tourism event platform with a self-hosted Strapi CMS.
+- [BAKARA case study](https://ramasanjaya.vercel.app/work/bakara): A batik kiosk with 18 motifs, a phone scanner and a live try-on screen.
+- [MiroFish-Offline case study](https://ramasanjaya.vercel.app/work/mirofish): A fully local fork of MiroFish I run daily — Neo4j graph, a local 9B model, and the fixes that keep it alive.
+- [Student deck](https://ramasanjaya.vercel.app/work/student): Eight concept projects from 2021–2024, shown as the original slides.
+- [Writing](https://ramasanjaya.vercel.app/blog): Notes from building software.
+
+## Writing
+- [Matching 1,170 exporters against 71,349 evidence rows](https://ramasanjaya.vercel.app/blog/matching-1170-exporters): The score was never the hard part. Deciding what counts as evidence was.
+- [Making 3D objects and game assets is very easy now](https://ramasanjaya.vercel.app/blog/making-3d-is-easy-now): From trying a headless Blender CLI to a small game you can play, with an AI agent doing the scripting.
+
+## Files
+- [CV (PDF)](https://ramasanjaya.vercel.app/cv-rama-sanjaya.pdf)
+- [Sitemap](https://ramasanjaya.vercel.app/sitemap.xml)
+- [RSS](https://ramasanjaya.vercel.app/rss.xml)

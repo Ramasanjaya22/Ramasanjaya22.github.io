@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://ramasanjaya.vercel.app/</loc><lastmod>2026-11-28</lastmod><image:image><image:loc>https://ramasanjaya.vercel.app/og.jpg</image:loc><image:title>Rama Sanjaya — product engineer</image:title></image:image></url>
+<url><loc>https://ramasanjaya.vercel.app/about</loc><lastmod>2026-11-28</lastmod><image:image><image:loc>https://ramasanjaya.vercel.app/og.jpg</image:loc><image:title>About Rama Sanjaya</image:title></image:image></url>
+<url><loc>https://ramasanjaya.vercel.app/blog</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://ramasanjaya.vercel.app/og.jpg</image:loc><image:title>Writing by Rama Sanjaya</image:title></image:image></url>
+<url><loc>https://ramasanjaya.vercel.app/work/byris</loc><lastmod>2026-11-02</lastmod><image:image><image:loc>https://ramasanjaya.vercel.app/work/byris/flow.webp</image:loc><image:title>BYRIS data path</image:title></image:image></url>
+<url><loc>https://ramasanjaya.vercel.app/work/bakara</loc><lastmod>2026-11-02</lastmod><image:image><image:loc>https://ramasanjaya.vercel.app/work/bakara/live/menu.webp</image:loc><image:title>BAKARA kiosk menu</image:title></image:image></url>
+<url><loc>https://ramasanjaya.vercel.app/work/nusa</loc><lastmod>2026-11-03</lastmod><image:image><image:loc>https://ramasanjaya.vercel.app/work/nusa/live/tour.webp</image:loc><image:title>NusaSportJourney event page</image:title></image:image></url>
+<url><loc>https://ramasanjaya.vercel.app/work/mirofish</loc><lastmod>2026-11-09</lastmod><image:image><image:loc>https://ramasanjaya.vercel.app/work/mirofish/card.webp</image:loc><image:title>MiroFish-Offline interface</image:title></image:image></url>
+<url><loc>https://ramasanjaya.vercel.app/work/student</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://ramasanjaya.vercel.app/work/student/og.jpg</image:loc><image:title>Student portfolio deck</image:title></image:image></url>
+<url><loc>https://ramasanjaya.vercel.app/blog/matching-1170-exporters</loc><lastmod>2026-11-01</lastmod><image:image><image:loc>https://ramasanjaya.vercel.app/blog/matching-1170-exporters/og.jpg</image:loc><image:title>Matching 1,170 exporters against 71,349 evidence rows</image:title></image:image></url>
+<url><loc>https://ramasanjaya.vercel.app/blog/making-3d-is-easy-now</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://ramasanjaya.vercel.app/blog/making-3d-is-easy-now/og.jpg</image:loc><image:title>Making 3D objects and game assets is very easy now</image:title></image:image></url>
+</urlset>

@@ -1,0 +1,2 @@
+const u=[...` 	
+\r\f \v\uFEFF`];function o(l,f,r){var n=l==null?"":""+l;if(f&&(n=n?n+" "+f:f),r){for(var s of Object.keys(r))if(r[s])n=n?n+" "+s:s;else if(n.length)for(var i=s.length,t=0;(t=n.indexOf(s,t))>=0;){var e=t+i;(t===0||u.includes(n[t-1]))&&(e===n.length||u.includes(n[e]))?n=(t===0?"":n.substring(0,t))+n.substring(e+1):t=e}}return n===""?null:n}function c(l,f){return String(l)}export{c as a,o as t};
