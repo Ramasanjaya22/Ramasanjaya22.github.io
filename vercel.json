@@ -48,12 +48,5 @@
         }
       ]
     }
-  ],
-  "redirects": [
-    {
-      "source": "/blog/student-portfolio-2021-2024",
-      "destination": "/work/student",
-      "permanent": true
-    }
   ]
 }

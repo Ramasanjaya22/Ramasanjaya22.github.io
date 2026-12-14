@@ -27,7 +27,8 @@ Rama Sanjaya is a product engineer based in Bandung & Jakarta, Indonesia (GMT+7)
 - [Writing](https://ramasanjaya.vercel.app/blog): Notes from building software.
 
 ## Writing
-- [Matching 1,170 exporters against 71,349 evidence rows](https://ramasanjaya.vercel.app/blog/matching-1170-exporters): The score was never the hard part. Deciding what counts as evidence was.
+- [My matcher found 7,789 pairs. I kept a list of 106.](https://ramasanjaya.vercel.app/blog/matching-1170-exporters): Coffee matched cocoa, and two identical product lists matched each other. Looking right was not enough.
+- [Eight projects from my student years](https://ramasanjaya.vercel.app/blog/student-portfolio-2021-2024): A reading ranking, a second place, and a lot of augmented reality: my old student deck.
 - [Making 3D objects and game assets is very easy now](https://ramasanjaya.vercel.app/blog/making-3d-is-easy-now): From trying a headless Blender CLI to a small game you can play, with an AI agent doing the scripting.
 
 ## Files

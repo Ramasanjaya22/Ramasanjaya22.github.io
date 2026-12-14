@@ -8,17 +8,27 @@
 <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://ramasanjaya.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
 <item>
-<title>Matching 1,170 exporters against 71,349 evidence rows</title>
+<title>My matcher found 7,789 pairs. I kept a list of 106.</title>
 <link>https://ramasanjaya.vercel.app/blog/matching-1170-exporters</link>
 <guid isPermaLink="true">https://ramasanjaya.vercel.app/blog/matching-1170-exporters</guid>
 <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
-<description>Every claim in BYRIS points at one of 71,349 evidence rows across 1,170 exporters. Keeping that provenance attached was the hard part</description>
+<description>A supplier matcher returned 7,789 candidate pairs that looked plausible. The final list had 106. What was wrong, and why 71,349 rows are not all proof.</description>
 <category>BYRIS</category>
-<category>Indonesian exporters</category>
+<category>Indonesian suppliers</category>
 <category>data provenance</category>
 <category>PostgreSQL</category>
-<category>Go</category>
 <category>matching</category>
+</item>
+<item>
+<title>Eight projects from my student years</title>
+<link>https://ramasanjaya.vercel.app/blog/student-portfolio-2021-2024</link>
+<guid isPermaLink="true">https://ramasanjaya.vercel.app/blog/student-portfolio-2021-2024</guid>
+<pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+<description>Eight concept projects from 2021 to 2024 at Telkom University, shown with the original slides: Bacain AI, MahirTalk AI, AnyBuy, Patrol AR and more.</description>
+<category>Telkom University</category>
+<category>student projects</category>
+<category>AR</category>
+<category>UI/UX</category>
 </item>
 <item>
 <title>Making 3D objects and game assets is very easy now</title>
